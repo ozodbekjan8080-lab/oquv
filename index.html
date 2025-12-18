@@ -1,0 +1,150 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>test</title>
+</head>
+<body>
+    <div class="flex">
+        <div class="col">
+            <h2>So'zni ozod</h2>
+            <input onkeyup="myText()" type="text" id="soz">
+            <textarea placeholder="Code :" id="soz1"></textarea>
+        </div>
+        <div class="col">
+            <h2>Kodni kiriting</h2>
+            <input onkeyup="myCod()" type="text" id="kod">
+            <textarea placeholder="Text :" id="kod1"></textarea>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html> -->
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduMarkaz | O‘quv markazi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo-box">
+            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" alt="Logo" class="logo">
+            <span class="site-title">EduMarkaz</span>
+        </div>
+        <nav>
+            <a href="#courses">Kurslar</a>
+            <a href="#mentors">O‘qituvchilar</a>
+            <a href="#contact">Aloqa</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>O‘qish – Kelajak kaliti!</h1>
+            <p>EduMarkazda zamonaviy kasblar, chet tillar va dasturlash bo‘yicha bilim oling. O‘z sohangizda yetakchi
+                bo‘ling!</p>
+            <a href="#apply" class="hero-btn">Kursga yozilish</a>
+        </section>
+        <section id="courses">
+            <h2>Asosiy kurslarimiz</h2>
+            <div class="course-list">
+                <div class="course-card">
+                    <h3>Ingliz tili</h3>
+                    <p>Zero bosqichdan IELTSgacha: zamonaviy metodika, amaliy mashg‘ulotlar va so‘zlashuv klublari.</p>
+                </div>
+                <div class="course-card">
+                    <h3>Dasturlash (Python, Web)</h3>
+                    <p>Yoshlar va kattalar uchun: algoritmlar, web-sayt yaratish, amaliy loyihalar va portfolio.</p>
+                </div>
+                <div class="course-card">
+                    <h3>Matematika</h3>
+                    <p>Maktab va oliy o‘quv yurtiga tayyorlov: individual va guruhli darslar, testlar, olimpiada
+                        tayyorligi.</p>
+                </div>
+                <div class="course-card">
+                    <h3>Rus tili</h3>
+                    <p>Grammatika, nutq va yozish: interaktiv mashg‘ulotlar, so‘zlashuvlar va audio darslar.</p>
+                </div>
+            </div>
+        </section>
+        <section id="mentors">
+            <h2>O‘qituvchilarimiz</h2>
+            <div class="mentor-list">
+                <div class="mentor-card">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="mentor">
+                    <h4>Javlon Abdullayev</h4>
+                    <p>Senior Python dasturchi, 5+ yil tajriba</p>
+                </div>
+                <div class="mentor-card">
+                    <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="mentor">
+                    <h4>Madina Karimova</h4>
+                    <p>Ingliz tili filologi, TESOL sertifikat</p>
+                </div>
+                <div class="mentor-card">
+                    <img src="https://randomuser.me/api/portraits/men/76.jpg" alt="mentor">
+                    <h4>Bekzod Otabekov</h4>
+                    <p>Matematika olimpiada treneri, 8 yil tajriba</p>
+                </div>
+            </div>
+        </section>
+        <section id="apply">
+            <h2>Kursga onlayn ariza</h2>
+            <form id="applyForm">
+                <input type="text" name="name" placeholder="Ismingiz" required>
+                <input type="tel" name="phone" placeholder="Telefon raqamingiz" required>
+                <select name="course" required>
+                    <option value="" disabled selected>Kursni tanlang</option>
+                    <option>Ingliz tili</option>
+                    <option>Dasturlash</option>
+                    <option>Matematika</option>
+                    <option>Rus tili</option>
+                    <option>Huquq</option>
+                </select>
+                <button type="submit">Yuborish</button>
+                <p class="form-msg" id="formMsg"></p>
+            </form>
+        </section>
+        <section id="contact">
+            <h2>Aloqa</h2>
+            <div class="contact-info">
+                <p><b>Manzil:</b> Buxoro shahar,  losha mbf</p>
+                <p><b>Telefon:</b> <a href="tel:+998901234567">+998 90 299 33 61</a></p>
+                <p><b>Instagram:</b> <a href="https://www.instagram.com/09_rajabov_officiall?igsh=cGJhcG5zNmF0eXV4" target="_blank">instagram</a></p>
+                <p><b>Telegram:</b> <a href="https://t.me/rajabovku" target="_blank">rajabovku</a></p>
+            </div>
+            <iframe class="map"
+                src="https://yandex.uz/map-widget/v1/?um=constructor%3A5e540f9dbe8f6a3eafae9f0b2b43e7b1a7c20f7e1f11b8c2d6a2ed293c7e2d07&amp;source=constructor"
+                width="100%" height="220" frameborder="0"></iframe>
+        </section>
+
+        <!-- QIZIQARLI QO'SHIMCHA: Talabalar fikrlari slayderi -->
+        <section id="testimonials">
+            <h2>Talabalarimiz fikrlari</h2>
+            <div class="testimonial-slider" id="testimonialSlider">
+                <!-- JS orqali to‘ldiriladi -->
+            </div>
+            <div class="testimonial-controls">
+                <button onclick="prevTestimonial()">⟨</button>
+                <button onclick="nextTestimonial()">⟩</button>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 EduMarkaz | O‘quv markazi</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
